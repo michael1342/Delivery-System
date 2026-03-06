@@ -3,9 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Delivery Cost Calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="container">
+        <h1>Delivery Cost Calculator</h1>
+        <div class="form-group">
+            <label for="select">Select Destination:</label>
+            <select name="select" id="select">
+                <option id="ibadan" value="ibadan">Ibadan</option>
+                <option id="lagos" value="lagos">Lagos</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="pW">Package Weight (kg):</label>
+            <input id="pW" type="text" placeholder="Enter package weight">
+        </div>
+        <div class="checkbox-group">
+            <input type="checkbox" id="express">
+            <label for="express">Express Delivery</label>
+        </div>
+        <button id="btn">Calculate Cost</button>
+        <p id="result"></p>
+    </div>
     <script src="index.js" defer></script>
 </body>
 </html>
